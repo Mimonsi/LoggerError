@@ -1,0 +1,9 @@
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\bin\Debug\net48\LoggerError.dll
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\bin\Debug\net48\LoggerError.pdb
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.csproj.AssemblyReference.cache
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.AssemblyInfoInputs.cache
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.AssemblyInfo.cs
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.csproj.CoreCompileInputs.cache
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.dll
+C:\Users\Konsi\Documents\CS2-Modding\LoggerError\obj\Debug\net48\LoggerError.pdb
